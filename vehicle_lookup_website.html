@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f">
+<title>VehicleLookup — India</title>
+<style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#101d30;--panel2:#14243a;--line:#263b57;--muted:#9aacc3;--text:#eef5ff;--blue:#5b96ff;--mint:#66d7c8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(850px 480px at 82% -8%,#214a7d66,transparent 62%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:960px;margin:auto;padding:24px 20px 56px}.nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:58px}.brand{display:flex;gap:10px;align-items:center;font-size:18px;font-weight:800}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--mint));display:grid;place-items:center;color:#071522;font-size:21px}.pill{font-size:11px;color:#c2d5ee;border:1px solid #344b69;padding:6px 10px;border-radius:99px}.hero{text-align:center;max-width:680px;margin:auto}.eyebrow{color:#8dbaff;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(36px,7vw,56px);letter-spacing:-2px;line-height:1.05;margin:13px 0}.hero p{color:var(--muted);font-size:16px;margin:0}.search{max-width:710px;margin:30px auto 14px;padding:22px;border:1px solid #2a4260;border-radius:20px;background:linear-gradient(145deg,#172941ee,#101b2dee);box-shadow:0 25px 70px #0005}label{display:block;font-size:12px;font-weight:800;color:#c4d5eb;margin-bottom:9px;letter-spacing:.6px}.entry{display:flex;gap:10px}.entry input{flex:1;min-width:0;background:#091525;border:1px solid #344d6d;border-radius:12px;padding:15px;color:white;font-size:17px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;outline:none}.entry input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #5b96ff24}.entry button{border:0;border-radius:12px;background:linear-gradient(135deg,#619bff,#3974e9);color:white;font-weight:800;padding:0 22px;cursor:pointer}.hint{font-size:12px;color:#879bb5;margin-top:9px}.disclaimer{max-width:710px;margin:0 auto 25px;border:1px solid #66532c;background:#302719;color:#eed8a6;padding:13px 15px;border-radius:12px;font-size:13px}.result{max-width:710px;margin:0 auto 28px;display:none}.result.show{display:block}.rhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.rhead h2{font-size:18px;margin:0}.demo{font-size:10px;font-weight:800;letter-spacing:.5px;color:#f2d18b;background:#49391d;padding:5px 9px;border-radius:99px}.plate{display:inline-block;background:#f4f6f8;color:#152033;border:2px solid #c7d0da;border-radius:7px;padding:7px 15px;font-size:19px;font-weight:900;letter-spacing:2px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-top:14px}.field{background:var(--panel);border:1px solid var(--line);padding:14px;border-radius:13px}.field small{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.field strong{font-size:15px}.phone{display:flex;align-items:center;justify-content:space-between;gap:8px}.locked{font-size:11px;color:#a9c6ff;border:1px solid #38547b;border-radius:99px;padding:4px 7px}.privacy{margin-top:12px;padding:15px;border-radius:13px;background:#102b2a;border:1px solid #245652;color:#bde9e3;font-size:13px}.privacy b{display:block;color:#e3fffa;margin-bottom:4px}.next{max-width:710px;margin:0 auto 35px;padding:18px;border:1px solid #263b57;background:#101d30;border-radius:15px}.next h3{font-size:15px;margin:0 0 7px}.next p{font-size:13px;color:var(--muted);margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:40px 0}.feature{background:#101b2c;border:1px solid #22364f;border-radius:15px;padding:17px}.feature i{font-style:normal;font-size:21px}.feature h3{font-size:14px;margin:9px 0 4px}.feature p{font-size:12px;color:var(--muted);margin:0}.foot{text-align:center;border-top:1px solid #1d2b40;padding-top:20px;color:#71839c;font-size:12px}
+@media(max-width:620px){.wrap{padding:19px 15px 40px}.nav{margin-bottom:42px}.entry{flex-direction:column}.entry button{padding:14px}.grid{grid-template-columns:1fr}.features{grid-template-columns:1fr}.hero h1{letter-spacing:-1.2px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="nav"><div class="brand"><div class="logo">⌁</div>VehicleLookup</div><span class="pill">INDIA · VEHICLE SEARCH</span></header>
+<main>
+<section class="hero"><div class="eyebrow">Fast · Simple · Privacy-aware</div><h1>Vehicle details,<br>made easier.</h1><p>Enter a registration number to prepare a vehicle lookup and view the information available from an authorized source.</p></section>
+<section class="search"><label for="reg">VEHICLE REGISTRATION NUMBER</label><div class="entry"><input id="reg" maxlength="13" placeholder="e.g. KL01AB1234" autocomplete="off"><button id="search">Search vehicle →</button></div><div class="hint">Example: KL01AB1234 · Spaces are removed automatically</div></section>
+<div class="disclaimer">Preview mode: this website is not connected to VAHAN, an RTO, or a live data provider. The sample result below is not real vehicle data.</div>
+<section class="result" id="result" aria-live="polite">
+<div class="rhead"><h2>Vehicle lookup result</h2><span class="demo">DEMO · UNVERIFIED</span></div><div class="plate" id="plate">KL01AB1234</div>
+<div class="grid">
+<div class="field"><small>Registration number</small><strong id="r-reg">—</strong></div>
+<div class="field"><small>State / region code</small><strong id="r-state">—</strong></div>
+<div class="field"><small>Vehicle class</small><strong>Awaiting authorized data</strong></div>
+<div class="field"><small>Make / model</small><strong>Awaiting authorized data</strong></div>
+<div class="field"><small>Fuel type</small><strong>Awaiting authorized data</strong></div>
+<div class="field"><small>Insurance / fitness</small><strong>Check official source</strong></div>
+<div class="field" style="grid-column:1/-1"><small>Registered owner's mobile number</small><div class="phone"><strong>Not returned in this demo</strong><span class="locked">🔒 Protected</span></div></div>
+</div>
+<div class="privacy"><b>🔒 Phone number privacy</b>If an authorized government service provides a masked contact number, the website can display that masked value (for example, 98XXXXXX21). It cannot reveal or reconstruct the hidden digits.</div>
+</section>
+<section class="next"><h3>Need to contact the vehicle owner?</h3><p>For an accident, blocked access, unsafe parking, or an abandoned vehicle, contact local police or the relevant RTO. They can handle owner contact through official procedures.</p></section>
+<section class="features">
+<article class="feature"><i>🚘</i><h3>Vehicle information</h3><p>Show registration and vehicle attributes when an authorized data provider is connected.</p></article>
+<article class="feature"><i>🔐</i><h3>Privacy-first</h3><p>Display only contact details that the official source is permitted to disclose.</p></article>
+<article class="feature"><i>🔗</i><h3>Ready for integration</h3><p>Add an approved VAHAN / government or licensed API when you have access credentials.</p></article>
+</section>
+</main><footer class="foot">VehicleLookup · Independent demo · Not affiliated with any government department</footer></div>
+<script>
+const input=document.getElementById('reg'),result=document.getElementById('result');
+function lookup(){const value=input.value.toUpperCase().replace(/\\s+/g,'');if(!/^[A-Z]{2}[0-9]{1,2}[A-Z]{0,3}[0-9]{1,4}$/.test(value)){input.setCustomValidity('Enter a valid-looking registration number, e.g. KL01AB1234.');input.reportValidity();return;}input.setCustomValidity('');document.getElementById('plate').textContent=value;document.getElementById('r-reg').textContent=value;const codes={KL:'Kerala',TN:'Tamil Nadu',KA:'Karnataka',MH:'Maharashtra',DL:'Delhi',AP:'Andhra Pradesh',TS:'Telangana'};document.getElementById('r-state').textContent=codes[value.slice(0,2)]||'Code '+value.slice(0,2);result.classList.add('show');result.scrollIntoView({behavior:'smooth',block:'nearest'});}
+document.getElementById('search').addEventListener('click',lookup);input.addEventListener('keydown',e=>{if(e.key==='Enter')lookup()});input.addEventListener('input',()=>{input.value=input.value.toUpperCase();result.classList.remove('show')});
+</script></body></html>
